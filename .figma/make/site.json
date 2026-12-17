@@ -1,0 +1,10 @@
+{
+  "description": "A repository-focused app for exploring a black hole–themed operating system concept and related programming projects.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
