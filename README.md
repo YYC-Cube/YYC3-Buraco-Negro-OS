@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-68%25-green)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 葡萄牙语科幻终端界面「BURACO NEGRO OS」：事件视口可视化（吸积盘弧线/恒星场/灯丝）、命令行（ajuda/status/teleporte 等）、文件导入（仅文本展示）与虚拟仓库 `.bitv1000`。基于 React 19 + Vite 8 + Tailwind CSS 4 单文件纯 SVG 绘制。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
