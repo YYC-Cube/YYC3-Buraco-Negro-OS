@@ -26,6 +26,21 @@
 
 > 本地目录名为 `YYC3-Buraco-Negro-OS`，远程仓库名为 `YYC3-Simulador-De-Buraco-Negro`，两者为同一项目。
 
+## 🌍 设计语言 · Design Language
+
+**双语全局全维度覆盖 / Bilingual global coverage in all dimensions**
+
+- 当前语种 / Current language：**中文 / Chinese**（默认显示 / default display）
+- 副语种 / Secondary language：English
+- 可安装 YYC³ 自研语言包 / Installable YYC³ self-developed i18n package：
+
+```bash
+npm i @yyc3/i18n-core
+```
+
+> `@yyc3/i18n-core` 是 YYC³（YanYuCloudCube）智能应用链中的国际化基础设施层，为整个生态提供多语言、AI 翻译、MCP 协议集成能力——YYC³ 生态「五高五标五化五维」核心理念在国际化领域的具体落地。
+> `@yyc3/i18n-core` is the i18n infrastructure layer of the YYC³ (YanYuCloudCube) intelligent application chain, providing multilingual support, AI translation and MCP protocol integration — a concrete implementation of the YYC³ "Five-High, Five-Standard, Five-Transformation, Five-Dimension" philosophy.
+
 ## 特性
 
 - **事件视口可视化**（`src/App.tsx`，336 行）：种子随机（`seeded()`）生成 205 颗恒星、76 条吸积盘弧线、107 条灯丝，黑洞剪影与事件视界标注，传送门模式切换配色。
