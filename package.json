@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "keywords": ["yyc3-buraco-negro-os", "ai-family", "blackhole", "coverage-gated", "physics", "simulation", "typescript", "webgl", "yanyucloudcube", "yyc3"],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
